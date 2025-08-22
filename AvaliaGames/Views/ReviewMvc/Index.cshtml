@@ -1,0 +1,68 @@
+﻿@{
+    ViewData["Title"] = "Gerenciamento de Reviews";
+}
+
+<h2>Reviews</h2>
+
+<!-- 🔹 Campo de busca -->
+<div class="mb-3 d-flex align-items-center">
+    <input type="text" id="searchReview" placeholder="Buscar por jogo" class="form-control me-2" />
+    <button id="btnSearchReview" class="btn btn-primary">Buscar</button>
+</div>
+
+<!-- 🔹 Filtro de tipo de avaliação -->
+<div class="mb-3">
+    <label class="form-label me-2">Exibir:</label>
+    <div class="form-check form-check-inline">
+        <input class="form-check-input" type="radio" name="reviewFilter" id="allReviews" value="all" checked>
+        <label class="form-check-label" for="allReviews">Todas as avaliações</label>
+    </div>
+    <div class="form-check form-check-inline">
+        <input class="form-check-input" type="radio" name="reviewFilter" id="myReviews" value="mine">
+        <label class="form-check-label" for="myReviews">Minhas avaliações</label>
+    </div>
+</div>
+
+<div class="row" id="reviewContainer">
+    <!-- Cards de reviews serão carregados via JS -->
+</div>
+
+<div id="pagination" class="mt-2"></div>
+
+
+<!-- Modal de Review -->
+<div class="modal fade" id="reviewModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <form id="reviewForm">
+                <input type="hidden" id="reviewGameId">
+                <div class="modal-header">
+                    <h5 class="modal-title">Avaliação do Game</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="mb-3">
+                        <label class="form-label">Comentário</label>
+                        <textarea id="reviewComment" class="form-control" rows="3" required></textarea>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Nota (1 a 5)</label>
+                        <select id="reviewScore" class="form-control" required>
+                            <option value="1">1</option>
+                            <option value="2">2</option>
+                            <option value="3">3</option>
+                            <option value="4">4</option>
+                            <option value="5">5</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="submit" class="btn btn-primary">Salvar</button>
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+
+    <script src="~/Scripts/Review/review.js"></script>

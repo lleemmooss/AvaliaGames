@@ -1,0 +1,105 @@
+﻿@{
+    ViewData["Title"] = "Gerenciamento de Games";
+}
+
+<h2>JogosS</h2>
+
+<!-- 🔹 Campo de busca -->
+<div class="mb-3 d-flex align-items-center">
+    <input type="text" id="searchGame" placeholder="Buscar por nome" class="form-control me-2" />
+    <button id="btnSearchGame" class="btn btn-primary">Buscar</button>
+</div>
+
+<div id="adminActions">
+    <button id="btnAddGame" class="btn btn-success mb-3">Adicionar Game</button>
+</div>
+
+<div class="row" id="gamesContainer">
+    <!-- Cards de jogos serão carregados via JS -->
+</div>
+
+<div id="pagination" class="mt-2"></div>
+
+<!-- Modal de usuário -->
+<div class="modal fade" id="gameModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <form id="gamesForm">
+                <input type="hidden" id="gameId">
+                <div class="modal-header">
+                    <h5 class="modal-title">Game</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="mb-3">
+                        <label class="form-label">Nome do jogo</label>
+                        <input type="text" id="title" class="form-control">
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Publisher</label>
+                        <select id="publisher" class="form-control" required>
+                            <option value="">Selecione um publisher</option>
+                        </select>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Gênero</label>
+                        <input type="text" id="genre" class="form-control" required>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Descrição</label>
+                        <input type="text" id="description" class="form-control" required>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Data de lançamento</label>
+                        <input type="date" id="dateRelease" class="form-control" required>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Imagem</label>
+                        <input type="file" id="photo" class="form-control" required>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="submit" class="btn btn-primary">Salvar</button>
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- Modal de Review -->
+<div class="modal fade" id="reviewModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <form id="reviewForm">
+                <input type="hidden" id="reviewGameId">
+                <div class="modal-header">
+                    <h5 class="modal-title">Avaliação do Game</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="mb-3">
+                        <label class="form-label">Comentário</label>
+                        <textarea id="reviewComment" class="form-control" rows="3" required></textarea>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Nota (1 a 5)</label>
+                        <select id="reviewScore" class="form-control" required>
+                            <option value="1">1</option>
+                            <option value="2">2</option>
+                            <option value="3">3</option>
+                            <option value="4">4</option>
+                            <option value="5">5</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="submit" class="btn btn-primary">Salvar</button>
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<script src="~/Scripts/Game/game.js"></script>

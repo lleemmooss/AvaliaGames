@@ -1,0 +1,22 @@
+<div class="row no-gutter">
+    @{
+        string[] imgs = {
+                        "~/images/portfolio/1.jpg",
+                        "~/images/portfolio/2.jpg",
+                        "~/images/portfolio/3.jpg",
+                        "~/images/portfolio/4.jpg",
+                        "~/images/portfolio/5.jpg"
+             };
+    }
+
+    @foreach (var img in imgs)
+    {
+        <div class="col-xs-2 col-md-2">
+            <a href="#" class="portfolio-box">
+                @*<img src=@string.Format("~/images/portfolio/{0}.jpg",i) class="img-responsive" />
+                    <img src="~/images/portfolio/2.jpg" />*@
+                <img src="@Url.Content(img)" alt="Vinhos" width="380" height="200" />
+            </a>
+        </div>
+    }
+</div>

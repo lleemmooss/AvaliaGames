@@ -1,0 +1,118 @@
+# AvaliaGames 🎮
+
+AvaliaGames é um sistema desenvolvido em **.NET Framework 4.8** utilizando **MVC** e **Web API**, seguindo os princípios da **Arquitetura Limpa (Clean Architecture)**.  
+O sistema utiliza **SQL Server** como banco de dados e organiza suas responsabilidades em camadas bem definidas, garantindo separação de preocupações e facilidade de manutenção.
+
+
+Através dele, você pode: gerenciar os usuários de seu sistema, adicionar Publishers, adicionar Games. 
+Existem dos tipos de usuário: o Admnistrador, que pode gerenciar. E o usuário comum, que apenas avalçia os games cadastrados
+
+O sistema autimaticamente cria, na base de dados, um usuário Administrador!
+
+Usuário: Administrador
+Password: SenhaForte123!
+
+Você precisa logar com esse usuário para gerenciar o blog! Ou pode se registrar como usuário comum e avaliar os games cadastrados!
+
+Boa diversão!
+
+---
+
+## 📐 Estrutura do Projeto
+
+A solução está dividida nas seguintes camadas:
+
+- **Domain**  
+  Contém as entidades de negócio, regras de domínio e interfaces puras.  
+  É independente de qualquer tecnologia externa.
+
+- **Application**  
+  Contém os casos de uso (services, DTOs, handlers).  
+  Orquestra as regras de negócio sem depender de detalhes de infraestrutura.
+
+- **Infrastructure**  
+  Implementa o acesso a dados (Repositories, Entity Framework, SQL Server).  
+  Também concentra integrações externas (APIs de terceiros, serviços de e-mail, etc).
+
+- **Web**  
+  Camada de apresentação em **ASP.NET MVC + Web API**.  
+  Expõe endpoints REST e a interface web do sistema.
+
+- **CrossCutting**  
+  Serviços e utilitários que podem ser usados em todas as camadas (ex: Logging, IoC, mapeamentos, validações).
+
+---
+
+## 🗄️ Banco de Dados
+
+- Banco de dados: **SQL Server**  
+- Criação e atualização de tabelas: via **Migrations do Entity Framework**  
+- Triggers e tabelas de auditoria: via **script externo (`setup.ps1`)**
+
+### 🔹 Migrations
+As **migrations** são executadas diretamente pelo **Visual Studio**, dentro do **Package Manager Console**:
+
+```powershell
+Update-Database -ProjectName AvaliaGames.Infrastructure -StartupProjectName AvaliaGames.Web -Verbose
+
+🔹 Triggers e Auditoria
+
+Para manter a rastreabilidade, o sistema possui triggers de auditoria.
+Essas triggers não são aplicadas pelas migrations, mas sim por um script separado.
+
+O script setup.ps1 executa:
+
+audit_table.sql → Criação da tabela de auditoria
+
+triggers.sql → Criação das triggers nas tabelas principais
+
+O script utiliza autenticação integrada (Windows Authentication), sem necessidade de senha.
+
+⚙️ Como rodar o Setup
+
+Abra o PowerShell na pasta do projeto.
+
+Execute: .\setup.ps1
+
+
+Caso o PowerShell bloqueie a execução de scripts, rode antes:
+
+Set-ExecutionPolicy -Scope Process Bypass
+
+✅ Padrões Seguidos
+
+Clean Architecture (camadas independentes, desacoplamento)
+
+Entity Framework para migrations
+
+SQL Server como banco relacional
+
+ASP.NET MVC 4.8 + Web API no backend
+
+Autenticação integrada (Windows) para execução de scripts no setup
+
+📂 Estrutura de Pastas (Visão Geral)
+
+AvaliaGames/
+├── Domain/              # Entidades e regras de negócio
+├── Application/         # Casos de uso e serviços de aplicação
+├── Infrastructure/      # Acesso a dados e integrações
+├── Web/                 # ASP.NET MVC e Web API
+├── CrossCutting/        # Utilitários e serviços compartilhados
+├── audit_table.sql      # Script de criação da tabela de auditoria
+├── triggers.sql         # Script de criação das triggers
+├── setup.ps1            # Script de execução dos arquivos SQL
+└── README.md            # Este arquivo
+
+
+📝 Observações
+
+As migrations devem sempre ser rodadas antes do setup.
+
+O setup.ps1 pode ser rodado novamente a qualquer momento, caso seja necessário recriar as triggers.
+
+O projeto está preparado para evoluir sem quebrar a separação de camadas definida pela arquitetura limpa.
+
+Você pode acessar a documentação no link: https://localhost:44373/swagger/
+
+Para usar o swagger, é necessário efetuar o login (usando a rota /login). Essa rota vai gerar um token. Esse token deve ser colocado no campo api_key do Swagger, com o seguinte formato: Bearer token.

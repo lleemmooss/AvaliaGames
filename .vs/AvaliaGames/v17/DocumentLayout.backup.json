@@ -1,0 +1,1032 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\ProjetosTeste\\AvaliaGames\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{21B80025-D843-476A-A7A7-FC638FC6B350}|AvaliaGames\\AvaliaGames.Web.csproj|D:\\ProjetosTeste\\AvaliaGames\\avaliagames\\filters\\setdbcontextuserfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21B80025-D843-476A-A7A7-FC638FC6B350}|AvaliaGames\\AvaliaGames.Web.csproj|solutionrelative:avaliagames\\filters\\setdbcontextuserfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78A6C317-9017-46D6-8902-5B89669DDF55}|AvaliaGames.Infrastructure\\AvaliaGames.Infrastructure.csproj|D:\\ProjetosTeste\\AvaliaGames\\avaliagames.infrastructure\\migrations\\configuration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78A6C317-9017-46D6-8902-5B89669DDF55}|AvaliaGames.Infrastructure\\AvaliaGames.Infrastructure.csproj|solutionrelative:avaliagames.infrastructure\\migrations\\configuration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21B80025-D843-476A-A7A7-FC638FC6B350}|AvaliaGames\\AvaliaGames.Web.csproj|D:\\ProjetosTeste\\AvaliaGames\\avaliagames\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{21B80025-D843-476A-A7A7-FC638FC6B350}|AvaliaGames\\AvaliaGames.Web.csproj|solutionrelative:avaliagames\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78A6C317-9017-46D6-8902-5B89669DDF55}|AvaliaGames.Infrastructure\\AvaliaGames.Infrastructure.csproj|d:\\projetosteste\\avaliagames\\avaliagames.infrastructure\\blogdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78A6C317-9017-46D6-8902-5B89669DDF55}|AvaliaGames.Infrastructure\\AvaliaGames.Infrastructure.csproj|solutionrelative:avaliagames.infrastructure\\blogdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78A6C317-9017-46D6-8902-5B89669DDF55}|AvaliaGames.Infrastructure\\AvaliaGames.Infrastructure.csproj|D:\\ProjetosTeste\\AvaliaGames\\avaliagames.infrastructure\\repositories\\gamerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78A6C317-9017-46D6-8902-5B89669DDF55}|AvaliaGames.Infrastructure\\AvaliaGames.Infrastructure.csproj|solutionrelative:avaliagames.infrastructure\\repositories\\gamerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88F99538-B1F4-4231-AF0F-DF34A986BB89}|AvaliaGames.CrossCutting\\AvaliaGames.CrossCutting.csproj|D:\\ProjetosTeste\\AvaliaGames\\avaliagames.crosscutting\\ioc\\dependencyinjectionconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88F99538-B1F4-4231-AF0F-DF34A986BB89}|AvaliaGames.CrossCutting\\AvaliaGames.CrossCutting.csproj|solutionrelative:avaliagames.crosscutting\\ioc\\dependencyinjectionconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56D2390-9857-48DC-B027-B812FD08FDCE}|AvaliaGames.Domain\\AvaliaGames.Domain.csproj|D:\\ProjetosTeste\\AvaliaGames\\avaliagames.domain\\models\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F56D2390-9857-48DC-B027-B812FD08FDCE}|AvaliaGames.Domain\\AvaliaGames.Domain.csproj|solutionrelative:avaliagames.domain\\models\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46377E0F-D73D-4C13-9C7E-00574F6BB10D}|AvaliaGames.Application\\AvaliaGames.Application.csproj|D:\\ProjetosTeste\\AvaliaGames\\avaliagames.application\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46377E0F-D73D-4C13-9C7E-00574F6BB10D}|AvaliaGames.Application\\AvaliaGames.Application.csproj|solutionrelative:avaliagames.application\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21B80025-D843-476A-A7A7-FC638FC6B350}|AvaliaGames\\AvaliaGames.Web.csproj|D:\\ProjetosTeste\\AvaliaGames\\avaliagames\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21B80025-D843-476A-A7A7-FC638FC6B350}|AvaliaGames\\AvaliaGames.Web.csproj|solutionrelative:avaliagames\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46377E0F-D73D-4C13-9C7E-00574F6BB10D}|AvaliaGames.Application\\AvaliaGames.Application.csproj|D:\\ProjetosTeste\\AvaliaGames\\avaliagames.application\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46377E0F-D73D-4C13-9C7E-00574F6BB10D}|AvaliaGames.Application\\AvaliaGames.Application.csproj|solutionrelative:avaliagames.application\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21B80025-D843-476A-A7A7-FC638FC6B350}|AvaliaGames\\AvaliaGames.Web.csproj|D:\\ProjetosTeste\\AvaliaGames\\avaliagames\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21B80025-D843-476A-A7A7-FC638FC6B350}|AvaliaGames\\AvaliaGames.Web.csproj|solutionrelative:avaliagames\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56D2390-9857-48DC-B027-B812FD08FDCE}|AvaliaGames.Domain\\AvaliaGames.Domain.csproj|D:\\ProjetosTeste\\AvaliaGames\\avaliagames.domain\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F56D2390-9857-48DC-B027-B812FD08FDCE}|AvaliaGames.Domain\\AvaliaGames.Domain.csproj|solutionrelative:avaliagames.domain\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21B80025-D843-476A-A7A7-FC638FC6B350}|AvaliaGames\\AvaliaGames.Web.csproj|D:\\ProjetosTeste\\AvaliaGames\\avaliagames\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21B80025-D843-476A-A7A7-FC638FC6B350}|AvaliaGames\\AvaliaGames.Web.csproj|solutionrelative:avaliagames\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21B80025-D843-476A-A7A7-FC638FC6B350}|AvaliaGames\\AvaliaGames.Web.csproj|D:\\ProjetosTeste\\AvaliaGames\\avaliagames\\controllers\\reviewcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21B80025-D843-476A-A7A7-FC638FC6B350}|AvaliaGames\\AvaliaGames.Web.csproj|solutionrelative:avaliagames\\controllers\\reviewcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21B80025-D843-476A-A7A7-FC638FC6B350}|AvaliaGames\\AvaliaGames.Web.csproj|D:\\ProjetosTeste\\AvaliaGames\\avaliagames\\controllers\\publishercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21B80025-D843-476A-A7A7-FC638FC6B350}|AvaliaGames\\AvaliaGames.Web.csproj|solutionrelative:avaliagames\\controllers\\publishercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21B80025-D843-476A-A7A7-FC638FC6B350}|AvaliaGames\\AvaliaGames.Web.csproj|D:\\ProjetosTeste\\AvaliaGames\\avaliagames\\controllers\\gamecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21B80025-D843-476A-A7A7-FC638FC6B350}|AvaliaGames\\AvaliaGames.Web.csproj|solutionrelative:avaliagames\\controllers\\gamecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21B80025-D843-476A-A7A7-FC638FC6B350}|AvaliaGames\\AvaliaGames.Web.csproj|D:\\ProjetosTeste\\AvaliaGames\\avaliagames\\controllers\\gamemvccontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21B80025-D843-476A-A7A7-FC638FC6B350}|AvaliaGames\\AvaliaGames.Web.csproj|solutionrelative:avaliagames\\controllers\\gamemvccontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67EB8210-C6FA-413B-B1FD-AE7B62056D5C}|AvaliaGames.UtilLibrary\\AvaliaGames.UtilLibrary.csproj|D:\\ProjetosTeste\\AvaliaGames\\avaliagames.utillibrary\\passwordhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67EB8210-C6FA-413B-B1FD-AE7B62056D5C}|AvaliaGames.UtilLibrary\\AvaliaGames.UtilLibrary.csproj|solutionrelative:avaliagames.utillibrary\\passwordhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67EB8210-C6FA-413B-B1FD-AE7B62056D5C}|AvaliaGames.UtilLibrary\\AvaliaGames.UtilLibrary.csproj|D:\\ProjetosTeste\\AvaliaGames\\avaliagames.utillibrary\\utillibrary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67EB8210-C6FA-413B-B1FD-AE7B62056D5C}|AvaliaGames.UtilLibrary\\AvaliaGames.UtilLibrary.csproj|solutionrelative:avaliagames.utillibrary\\utillibrary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56D2390-9857-48DC-B027-B812FD08FDCE}|AvaliaGames.Domain\\AvaliaGames.Domain.csproj|D:\\ProjetosTeste\\AvaliaGames\\avaliagames.domain\\abstractions\\ipublisherrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F56D2390-9857-48DC-B027-B812FD08FDCE}|AvaliaGames.Domain\\AvaliaGames.Domain.csproj|solutionrelative:avaliagames.domain\\abstractions\\ipublisherrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78A6C317-9017-46D6-8902-5B89669DDF55}|AvaliaGames.Infrastructure\\AvaliaGames.Infrastructure.csproj|D:\\ProjetosTeste\\AvaliaGames\\avaliagames.infrastructure\\repositories\\publisherrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78A6C317-9017-46D6-8902-5B89669DDF55}|AvaliaGames.Infrastructure\\AvaliaGames.Infrastructure.csproj|solutionrelative:avaliagames.infrastructure\\repositories\\publisherrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46377E0F-D73D-4C13-9C7E-00574F6BB10D}|AvaliaGames.Application\\AvaliaGames.Application.csproj|D:\\ProjetosTeste\\AvaliaGames\\avaliagames.application\\services\\gameservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46377E0F-D73D-4C13-9C7E-00574F6BB10D}|AvaliaGames.Application\\AvaliaGames.Application.csproj|solutionrelative:avaliagames.application\\services\\gameservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21B80025-D843-476A-A7A7-FC638FC6B350}|AvaliaGames\\AvaliaGames.Web.csproj|D:\\ProjetosTeste\\AvaliaGames\\avaliagames\\scripts\\game\\game.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{21B80025-D843-476A-A7A7-FC638FC6B350}|AvaliaGames\\AvaliaGames.Web.csproj|solutionrelative:avaliagames\\scripts\\game\\game.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21B80025-D843-476A-A7A7-FC638FC6B350}|AvaliaGames\\AvaliaGames.Web.csproj|D:\\ProjetosTeste\\AvaliaGames\\avaliagames\\views\\gamemvc\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{21B80025-D843-476A-A7A7-FC638FC6B350}|AvaliaGames\\AvaliaGames.Web.csproj|solutionrelative:avaliagames\\views\\gamemvc\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21B80025-D843-476A-A7A7-FC638FC6B350}|AvaliaGames\\AvaliaGames.Web.csproj|D:\\ProjetosTeste\\AvaliaGames\\avaliagames\\views\\publishermvc\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{21B80025-D843-476A-A7A7-FC638FC6B350}|AvaliaGames\\AvaliaGames.Web.csproj|solutionrelative:avaliagames\\views\\publishermvc\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21B80025-D843-476A-A7A7-FC638FC6B350}|AvaliaGames\\AvaliaGames.Web.csproj|D:\\ProjetosTeste\\AvaliaGames\\avaliagames\\views\\usermvc\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{21B80025-D843-476A-A7A7-FC638FC6B350}|AvaliaGames\\AvaliaGames.Web.csproj|solutionrelative:avaliagames\\views\\usermvc\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21B80025-D843-476A-A7A7-FC638FC6B350}|AvaliaGames\\AvaliaGames.Web.csproj|D:\\ProjetosTeste\\AvaliaGames\\avaliagames\\views\\reviewmvc\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{21B80025-D843-476A-A7A7-FC638FC6B350}|AvaliaGames\\AvaliaGames.Web.csproj|solutionrelative:avaliagames\\views\\reviewmvc\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21B80025-D843-476A-A7A7-FC638FC6B350}|AvaliaGames\\AvaliaGames.Web.csproj|D:\\ProjetosTeste\\AvaliaGames\\avaliagames\\scripts\\login\\login.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{21B80025-D843-476A-A7A7-FC638FC6B350}|AvaliaGames\\AvaliaGames.Web.csproj|solutionrelative:avaliagames\\scripts\\login\\login.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46377E0F-D73D-4C13-9C7E-00574F6BB10D}|AvaliaGames.Application\\AvaliaGames.Application.csproj|D:\\ProjetosTeste\\AvaliaGames\\avaliagames.application\\dtos\\user\\registeruserrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46377E0F-D73D-4C13-9C7E-00574F6BB10D}|AvaliaGames.Application\\AvaliaGames.Application.csproj|solutionrelative:avaliagames.application\\dtos\\user\\registeruserrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21B80025-D843-476A-A7A7-FC638FC6B350}|AvaliaGames\\AvaliaGames.Web.csproj|D:\\ProjetosTeste\\AvaliaGames\\avaliagames\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{21B80025-D843-476A-A7A7-FC638FC6B350}|AvaliaGames\\AvaliaGames.Web.csproj|solutionrelative:avaliagames\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46377E0F-D73D-4C13-9C7E-00574F6BB10D}|AvaliaGames.Application\\AvaliaGames.Application.csproj|D:\\ProjetosTeste\\AvaliaGames\\avaliagames.application\\dtos\\user\\registeruserresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46377E0F-D73D-4C13-9C7E-00574F6BB10D}|AvaliaGames.Application\\AvaliaGames.Application.csproj|solutionrelative:avaliagames.application\\dtos\\user\\registeruserresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46377E0F-D73D-4C13-9C7E-00574F6BB10D}|AvaliaGames.Application\\AvaliaGames.Application.csproj|D:\\ProjetosTeste\\AvaliaGames\\avaliagames.application\\dtos\\user\\usercreaterequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46377E0F-D73D-4C13-9C7E-00574F6BB10D}|AvaliaGames.Application\\AvaliaGames.Application.csproj|solutionrelative:avaliagames.application\\dtos\\user\\usercreaterequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46377E0F-D73D-4C13-9C7E-00574F6BB10D}|AvaliaGames.Application\\AvaliaGames.Application.csproj|D:\\ProjetosTeste\\AvaliaGames\\avaliagames.application\\dtos\\user\\changepasswordresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46377E0F-D73D-4C13-9C7E-00574F6BB10D}|AvaliaGames.Application\\AvaliaGames.Application.csproj|solutionrelative:avaliagames.application\\dtos\\user\\changepasswordresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46377E0F-D73D-4C13-9C7E-00574F6BB10D}|AvaliaGames.Application\\AvaliaGames.Application.csproj|D:\\ProjetosTeste\\AvaliaGames\\avaliagames.application\\dtos\\user\\userupdaterequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46377E0F-D73D-4C13-9C7E-00574F6BB10D}|AvaliaGames.Application\\AvaliaGames.Application.csproj|solutionrelative:avaliagames.application\\dtos\\user\\userupdaterequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78A6C317-9017-46D6-8902-5B89669DDF55}|AvaliaGames.Infrastructure\\AvaliaGames.Infrastructure.csproj|D:\\ProjetosTeste\\AvaliaGames\\avaliagames.infrastructure\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78A6C317-9017-46D6-8902-5B89669DDF55}|AvaliaGames.Infrastructure\\AvaliaGames.Infrastructure.csproj|solutionrelative:avaliagames.infrastructure\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46377E0F-D73D-4C13-9C7E-00574F6BB10D}|AvaliaGames.Application\\AvaliaGames.Application.csproj|D:\\ProjetosTeste\\AvaliaGames\\avaliagames.application\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{46377E0F-D73D-4C13-9C7E-00574F6BB10D}|AvaliaGames.Application\\AvaliaGames.Application.csproj|solutionrelative:avaliagames.application\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46377E0F-D73D-4C13-9C7E-00574F6BB10D}|AvaliaGames.Application\\AvaliaGames.Application.csproj|D:\\ProjetosTeste\\AvaliaGames\\avaliagames.application\\dtos\\user\\changepasswordrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46377E0F-D73D-4C13-9C7E-00574F6BB10D}|AvaliaGames.Application\\AvaliaGames.Application.csproj|solutionrelative:avaliagames.application\\dtos\\user\\changepasswordrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46377E0F-D73D-4C13-9C7E-00574F6BB10D}|AvaliaGames.Application\\AvaliaGames.Application.csproj|D:\\ProjetosTeste\\AvaliaGames\\avaliagames.application\\dtos\\user\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46377E0F-D73D-4C13-9C7E-00574F6BB10D}|AvaliaGames.Application\\AvaliaGames.Application.csproj|solutionrelative:avaliagames.application\\dtos\\user\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21B80025-D843-476A-A7A7-FC638FC6B350}|AvaliaGames\\AvaliaGames.Web.csproj|D:\\ProjetosTeste\\AvaliaGames\\avaliagames\\scripts\\review\\review.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{21B80025-D843-476A-A7A7-FC638FC6B350}|AvaliaGames\\AvaliaGames.Web.csproj|solutionrelative:avaliagames\\scripts\\review\\review.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46377E0F-D73D-4C13-9C7E-00574F6BB10D}|AvaliaGames.Application\\AvaliaGames.Application.csproj|D:\\ProjetosTeste\\AvaliaGames\\avaliagames.application\\services\\reviewservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46377E0F-D73D-4C13-9C7E-00574F6BB10D}|AvaliaGames.Application\\AvaliaGames.Application.csproj|solutionrelative:avaliagames.application\\services\\reviewservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56D2390-9857-48DC-B027-B812FD08FDCE}|AvaliaGames.Domain\\AvaliaGames.Domain.csproj|D:\\ProjetosTeste\\AvaliaGames\\avaliagames.domain\\abstractions\\ireviewrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F56D2390-9857-48DC-B027-B812FD08FDCE}|AvaliaGames.Domain\\AvaliaGames.Domain.csproj|solutionrelative:avaliagames.domain\\abstractions\\ireviewrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56D2390-9857-48DC-B027-B812FD08FDCE}|AvaliaGames.Domain\\AvaliaGames.Domain.csproj|D:\\ProjetosTeste\\AvaliaGames\\avaliagames.domain\\abstractions\\igamerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F56D2390-9857-48DC-B027-B812FD08FDCE}|AvaliaGames.Domain\\AvaliaGames.Domain.csproj|solutionrelative:avaliagames.domain\\abstractions\\igamerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78A6C317-9017-46D6-8902-5B89669DDF55}|AvaliaGames.Infrastructure\\AvaliaGames.Infrastructure.csproj|D:\\ProjetosTeste\\AvaliaGames\\avaliagames.infrastructure\\repositories\\reviewrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78A6C317-9017-46D6-8902-5B89669DDF55}|AvaliaGames.Infrastructure\\AvaliaGames.Infrastructure.csproj|solutionrelative:avaliagames.infrastructure\\repositories\\reviewrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46377E0F-D73D-4C13-9C7E-00574F6BB10D}|AvaliaGames.Application\\AvaliaGames.Application.csproj|D:\\ProjetosTeste\\AvaliaGames\\avaliagames.application\\dtos\\game\\gameresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46377E0F-D73D-4C13-9C7E-00574F6BB10D}|AvaliaGames.Application\\AvaliaGames.Application.csproj|solutionrelative:avaliagames.application\\dtos\\game\\gameresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21B80025-D843-476A-A7A7-FC638FC6B350}|AvaliaGames\\AvaliaGames.Web.csproj|D:\\ProjetosTeste\\AvaliaGames\\avaliagames\\scripts\\publisher\\publisher.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{21B80025-D843-476A-A7A7-FC638FC6B350}|AvaliaGames\\AvaliaGames.Web.csproj|solutionrelative:avaliagames\\scripts\\publisher\\publisher.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21B80025-D843-476A-A7A7-FC638FC6B350}|AvaliaGames\\AvaliaGames.Web.csproj|D:\\ProjetosTeste\\AvaliaGames\\avaliagames\\controllers\\reviewmvccontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21B80025-D843-476A-A7A7-FC638FC6B350}|AvaliaGames\\AvaliaGames.Web.csproj|solutionrelative:avaliagames\\controllers\\reviewmvccontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21B80025-D843-476A-A7A7-FC638FC6B350}|AvaliaGames\\AvaliaGames.Web.csproj|D:\\ProjetosTeste\\AvaliaGames\\avaliagames\\controllers\\usermvccontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21B80025-D843-476A-A7A7-FC638FC6B350}|AvaliaGames\\AvaliaGames.Web.csproj|solutionrelative:avaliagames\\controllers\\usermvccontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21B80025-D843-476A-A7A7-FC638FC6B350}|AvaliaGames\\AvaliaGames.Web.csproj|D:\\ProjetosTeste\\AvaliaGames\\avaliagames\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21B80025-D843-476A-A7A7-FC638FC6B350}|AvaliaGames\\AvaliaGames.Web.csproj|solutionrelative:avaliagames\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46377E0F-D73D-4C13-9C7E-00574F6BB10D}|AvaliaGames.Application\\AvaliaGames.Application.csproj|D:\\ProjetosTeste\\AvaliaGames\\avaliagames.application\\dtos\\review\\reviewresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46377E0F-D73D-4C13-9C7E-00574F6BB10D}|AvaliaGames.Application\\AvaliaGames.Application.csproj|solutionrelative:avaliagames.application\\dtos\\review\\reviewresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21B80025-D843-476A-A7A7-FC638FC6B350}|AvaliaGames\\AvaliaGames.Web.csproj|D:\\ProjetosTeste\\AvaliaGames\\avaliagames\\wwwroot\\css\\sitemin.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{21B80025-D843-476A-A7A7-FC638FC6B350}|AvaliaGames\\AvaliaGames.Web.csproj|solutionrelative:avaliagames\\wwwroot\\css\\sitemin.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21B80025-D843-476A-A7A7-FC638FC6B350}|AvaliaGames\\AvaliaGames.Web.csproj|D:\\ProjetosTeste\\AvaliaGames\\avaliagames\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{21B80025-D843-476A-A7A7-FC638FC6B350}|AvaliaGames\\AvaliaGames.Web.csproj|solutionrelative:avaliagames\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46377E0F-D73D-4C13-9C7E-00574F6BB10D}|AvaliaGames.Application\\AvaliaGames.Application.csproj|D:\\ProjetosTeste\\AvaliaGames\\avaliagames.application\\dtos\\review\\reviewcreaterequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46377E0F-D73D-4C13-9C7E-00574F6BB10D}|AvaliaGames.Application\\AvaliaGames.Application.csproj|solutionrelative:avaliagames.application\\dtos\\review\\reviewcreaterequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56D2390-9857-48DC-B027-B812FD08FDCE}|AvaliaGames.Domain\\AvaliaGames.Domain.csproj|D:\\ProjetosTeste\\AvaliaGames\\avaliagames.domain\\models\\review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F56D2390-9857-48DC-B027-B812FD08FDCE}|AvaliaGames.Domain\\AvaliaGames.Domain.csproj|solutionrelative:avaliagames.domain\\models\\review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46377E0F-D73D-4C13-9C7E-00574F6BB10D}|AvaliaGames.Application\\AvaliaGames.Application.csproj|D:\\ProjetosTeste\\AvaliaGames\\avaliagames.application\\dtos\\user\\loginresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46377E0F-D73D-4C13-9C7E-00574F6BB10D}|AvaliaGames.Application\\AvaliaGames.Application.csproj|solutionrelative:avaliagames.application\\dtos\\user\\loginresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21B80025-D843-476A-A7A7-FC638FC6B350}|AvaliaGames\\AvaliaGames.Web.csproj|D:\\ProjetosTeste\\AvaliaGames\\avaliagames\\controllers\\uploadcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21B80025-D843-476A-A7A7-FC638FC6B350}|AvaliaGames\\AvaliaGames.Web.csproj|solutionrelative:avaliagames\\controllers\\uploadcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21B80025-D843-476A-A7A7-FC638FC6B350}|AvaliaGames\\AvaliaGames.Web.csproj|D:\\ProjetosTeste\\AvaliaGames\\avaliagames\\views\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{21B80025-D843-476A-A7A7-FC638FC6B350}|AvaliaGames\\AvaliaGames.Web.csproj|solutionrelative:avaliagames\\views\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46377E0F-D73D-4C13-9C7E-00574F6BB10D}|AvaliaGames.Application\\AvaliaGames.Application.csproj|D:\\ProjetosTeste\\AvaliaGames\\avaliagames.application\\dtos\\upload\\uploadresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46377E0F-D73D-4C13-9C7E-00574F6BB10D}|AvaliaGames.Application\\AvaliaGames.Application.csproj|solutionrelative:avaliagames.application\\dtos\\upload\\uploadresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21B80025-D843-476A-A7A7-FC638FC6B350}|AvaliaGames\\AvaliaGames.Web.csproj|D:\\ProjetosTeste\\AvaliaGames\\avaliagames\\app_start\\swaggerconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21B80025-D843-476A-A7A7-FC638FC6B350}|AvaliaGames\\AvaliaGames.Web.csproj|solutionrelative:avaliagames\\app_start\\swaggerconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21B80025-D843-476A-A7A7-FC638FC6B350}|AvaliaGames\\AvaliaGames.Web.csproj|D:\\ProjetosTeste\\AvaliaGames\\avaliagames\\filters\\swaggerfileuploadfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21B80025-D843-476A-A7A7-FC638FC6B350}|AvaliaGames\\AvaliaGames.Web.csproj|solutionrelative:avaliagames\\filters\\swaggerfileuploadfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56D2390-9857-48DC-B027-B812FD08FDCE}|AvaliaGames.Domain\\AvaliaGames.Domain.csproj|D:\\ProjetosTeste\\AvaliaGames\\avaliagames.domain\\models\\publisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F56D2390-9857-48DC-B027-B812FD08FDCE}|AvaliaGames.Domain\\AvaliaGames.Domain.csproj|solutionrelative:avaliagames.domain\\models\\publisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46377E0F-D73D-4C13-9C7E-00574F6BB10D}|AvaliaGames.Application\\AvaliaGames.Application.csproj|D:\\ProjetosTeste\\AvaliaGames\\avaliagames.application\\services\\publisherservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46377E0F-D73D-4C13-9C7E-00574F6BB10D}|AvaliaGames.Application\\AvaliaGames.Application.csproj|solutionrelative:avaliagames.application\\services\\publisherservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21B80025-D843-476A-A7A7-FC638FC6B350}|AvaliaGames\\AvaliaGames.Web.csproj|D:\\ProjetosTeste\\AvaliaGames\\avaliagames\\controllers\\publishermvccontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21B80025-D843-476A-A7A7-FC638FC6B350}|AvaliaGames\\AvaliaGames.Web.csproj|solutionrelative:avaliagames\\controllers\\publishermvccontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21B80025-D843-476A-A7A7-FC638FC6B350}|AvaliaGames\\AvaliaGames.Web.csproj|D:\\ProjetosTeste\\AvaliaGames\\avaliagames\\scripts\\user\\user.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{21B80025-D843-476A-A7A7-FC638FC6B350}|AvaliaGames\\AvaliaGames.Web.csproj|solutionrelative:avaliagames\\scripts\\user\\user.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Web.config",
+              "DocumentMoniker": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames\\Web.config",
+              "RelativeDocumentMoniker": "AvaliaGames\\Web.config",
+              "ToolTip": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames\\Web.config",
+              "RelativeToolTip": "AvaliaGames\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-08-22T17:35:19.17Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DependencyInjectionConfig.cs",
+              "DocumentMoniker": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames.CrossCutting\\IoC\\DependencyInjectionConfig.cs",
+              "RelativeDocumentMoniker": "AvaliaGames.CrossCutting\\IoC\\DependencyInjectionConfig.cs",
+              "ToolTip": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames.CrossCutting\\IoC\\DependencyInjectionConfig.cs",
+              "RelativeToolTip": "AvaliaGames.CrossCutting\\IoC\\DependencyInjectionConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T17:20:02.206Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BlogDbContext.cs",
+              "DocumentMoniker": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames.Infrastructure\\BlogDbContext.cs",
+              "RelativeDocumentMoniker": "AvaliaGames.Infrastructure\\BlogDbContext.cs",
+              "ToolTip": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames.Infrastructure\\BlogDbContext.cs",
+              "RelativeToolTip": "AvaliaGames.Infrastructure\\BlogDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T17:11:54.331Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TokenService.cs",
+              "DocumentMoniker": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames.Application\\Services\\TokenService.cs",
+              "RelativeDocumentMoniker": "AvaliaGames.Application\\Services\\TokenService.cs",
+              "ToolTip": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames.Application\\Services\\TokenService.cs",
+              "RelativeToolTip": "AvaliaGames.Application\\Services\\TokenService.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAAAC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T16:59:49.219Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Global.asax.cs",
+              "DocumentMoniker": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames\\Global.asax.cs",
+              "RelativeDocumentMoniker": "AvaliaGames\\Global.asax.cs",
+              "ToolTip": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames\\Global.asax.cs",
+              "RelativeToolTip": "AvaliaGames\\Global.asax.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T16:52:10.902Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SetDbContextUserFilter.cs",
+              "DocumentMoniker": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames\\Filters\\SetDbContextUserFilter.cs",
+              "RelativeDocumentMoniker": "AvaliaGames\\Filters\\SetDbContextUserFilter.cs",
+              "ToolTip": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames\\Filters\\SetDbContextUserFilter.cs",
+              "RelativeToolTip": "AvaliaGames\\Filters\\SetDbContextUserFilter.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAA0wBMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T15:52:29.218Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Configuration.cs",
+              "DocumentMoniker": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames.Infrastructure\\Migrations\\Configuration.cs",
+              "RelativeDocumentMoniker": "AvaliaGames.Infrastructure\\Migrations\\Configuration.cs",
+              "ToolTip": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames.Infrastructure\\Migrations\\Configuration.cs",
+              "RelativeToolTip": "AvaliaGames.Infrastructure\\Migrations\\Configuration.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAABAwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T14:36:06.201Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "PasswordHelper.cs",
+              "DocumentMoniker": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames.UtilLibrary\\PasswordHelper.cs",
+              "RelativeDocumentMoniker": "AvaliaGames.UtilLibrary\\PasswordHelper.cs",
+              "ToolTip": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames.UtilLibrary\\PasswordHelper.cs",
+              "RelativeToolTip": "AvaliaGames.UtilLibrary\\PasswordHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T23:32:19.734Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "UtilLibrary.cs",
+              "DocumentMoniker": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames.UtilLibrary\\UtilLibrary.cs",
+              "RelativeDocumentMoniker": "AvaliaGames.UtilLibrary\\UtilLibrary.cs",
+              "ToolTip": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames.UtilLibrary\\UtilLibrary.cs",
+              "RelativeToolTip": "AvaliaGames.UtilLibrary\\UtilLibrary.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T23:31:02.804Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "RegisterUserResponse.cs",
+              "DocumentMoniker": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames.Application\\Dtos\\User\\RegisterUserResponse.cs",
+              "RelativeDocumentMoniker": "AvaliaGames.Application\\Dtos\\User\\RegisterUserResponse.cs",
+              "ToolTip": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames.Application\\Dtos\\User\\RegisterUserResponse.cs",
+              "RelativeToolTip": "AvaliaGames.Application\\Dtos\\User\\RegisterUserResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T22:42:27.114Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "UserCreateRequest.cs",
+              "DocumentMoniker": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames.Application\\Dtos\\User\\UserCreateRequest.cs",
+              "RelativeDocumentMoniker": "AvaliaGames.Application\\Dtos\\User\\UserCreateRequest.cs",
+              "ToolTip": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames.Application\\Dtos\\User\\UserCreateRequest.cs",
+              "RelativeToolTip": "AvaliaGames.Application\\Dtos\\User\\UserCreateRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T22:41:27.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "RegisterUserRequest.cs",
+              "DocumentMoniker": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames.Application\\Dtos\\User\\RegisterUserRequest.cs",
+              "RelativeDocumentMoniker": "AvaliaGames.Application\\Dtos\\User\\RegisterUserRequest.cs",
+              "ToolTip": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames.Application\\Dtos\\User\\RegisterUserRequest.cs",
+              "RelativeToolTip": "AvaliaGames.Application\\Dtos\\User\\RegisterUserRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T22:41:10.399Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "UserUpdateRequest.cs",
+              "DocumentMoniker": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames.Application\\Dtos\\User\\UserUpdateRequest.cs",
+              "RelativeDocumentMoniker": "AvaliaGames.Application\\Dtos\\User\\UserUpdateRequest.cs",
+              "ToolTip": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames.Application\\Dtos\\User\\UserUpdateRequest.cs",
+              "RelativeToolTip": "AvaliaGames.Application\\Dtos\\User\\UserUpdateRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T21:46:05.357Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "App.config",
+              "DocumentMoniker": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames.Application\\App.config",
+              "RelativeDocumentMoniker": "AvaliaGames.Application\\App.config",
+              "ToolTip": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames.Application\\App.config",
+              "RelativeToolTip": "AvaliaGames.Application\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-08-21T21:36:21.517Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ChangePasswordResponse.cs",
+              "DocumentMoniker": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames.Application\\Dtos\\User\\ChangePasswordResponse.cs",
+              "RelativeDocumentMoniker": "AvaliaGames.Application\\Dtos\\User\\ChangePasswordResponse.cs",
+              "ToolTip": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames.Application\\Dtos\\User\\ChangePasswordResponse.cs",
+              "RelativeToolTip": "AvaliaGames.Application\\Dtos\\User\\ChangePasswordResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T21:19:10.631Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "LoginRequest.cs",
+              "DocumentMoniker": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames.Application\\Dtos\\User\\LoginRequest.cs",
+              "RelativeDocumentMoniker": "AvaliaGames.Application\\Dtos\\User\\LoginRequest.cs",
+              "ToolTip": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames.Application\\Dtos\\User\\LoginRequest.cs",
+              "RelativeToolTip": "AvaliaGames.Application\\Dtos\\User\\LoginRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T21:16:08.227Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "ChangePasswordRequest.cs",
+              "DocumentMoniker": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames.Application\\Dtos\\User\\ChangePasswordRequest.cs",
+              "RelativeDocumentMoniker": "AvaliaGames.Application\\Dtos\\User\\ChangePasswordRequest.cs",
+              "ToolTip": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames.Application\\Dtos\\User\\ChangePasswordRequest.cs",
+              "RelativeToolTip": "AvaliaGames.Application\\Dtos\\User\\ChangePasswordRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T21:15:50.48Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "ReviewService.cs",
+              "DocumentMoniker": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames.Application\\Services\\ReviewService.cs",
+              "RelativeDocumentMoniker": "AvaliaGames.Application\\Services\\ReviewService.cs",
+              "ToolTip": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames.Application\\Services\\ReviewService.cs",
+              "RelativeToolTip": "AvaliaGames.Application\\Services\\ReviewService.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAAAEkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T19:13:23.21Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "IReviewRepository.cs",
+              "DocumentMoniker": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames.Domain\\Abstractions\\IReviewRepository.cs",
+              "RelativeDocumentMoniker": "AvaliaGames.Domain\\Abstractions\\IReviewRepository.cs",
+              "ToolTip": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames.Domain\\Abstractions\\IReviewRepository.cs",
+              "RelativeToolTip": "AvaliaGames.Domain\\Abstractions\\IReviewRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T19:12:30.544Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "ReviewRepository.cs",
+              "DocumentMoniker": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames.Infrastructure\\Repositories\\ReviewRepository.cs",
+              "RelativeDocumentMoniker": "AvaliaGames.Infrastructure\\Repositories\\ReviewRepository.cs",
+              "ToolTip": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames.Infrastructure\\Repositories\\ReviewRepository.cs",
+              "RelativeToolTip": "AvaliaGames.Infrastructure\\Repositories\\ReviewRepository.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAywEIAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T19:09:11.659Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "IGameRepository.cs",
+              "DocumentMoniker": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames.Domain\\Abstractions\\IGameRepository.cs",
+              "RelativeDocumentMoniker": "AvaliaGames.Domain\\Abstractions\\IGameRepository.cs",
+              "ToolTip": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames.Domain\\Abstractions\\IGameRepository.cs",
+              "RelativeToolTip": "AvaliaGames.Domain\\Abstractions\\IGameRepository.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAA0wBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T18:40:11.552Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "ReviewResponse.cs",
+              "DocumentMoniker": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames.Application\\Dtos\\Review\\ReviewResponse.cs",
+              "RelativeDocumentMoniker": "AvaliaGames.Application\\Dtos\\Review\\ReviewResponse.cs",
+              "ToolTip": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames.Application\\Dtos\\Review\\ReviewResponse.cs",
+              "RelativeToolTip": "AvaliaGames.Application\\Dtos\\Review\\ReviewResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T13:14:04.919Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "ReviewMvcController.cs",
+              "DocumentMoniker": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames\\Controllers\\ReviewMvcController.cs",
+              "RelativeDocumentMoniker": "AvaliaGames\\Controllers\\ReviewMvcController.cs",
+              "ToolTip": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames\\Controllers\\ReviewMvcController.cs",
+              "RelativeToolTip": "AvaliaGames\\Controllers\\ReviewMvcController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T17:14:25.478Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames\\Views\\ReviewMvc\\Index.cshtml",
+              "RelativeDocumentMoniker": "AvaliaGames\\Views\\ReviewMvc\\Index.cshtml",
+              "ToolTip": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames\\Views\\ReviewMvc\\Index.cshtml",
+              "RelativeToolTip": "AvaliaGames\\Views\\ReviewMvc\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-21T17:13:51.567Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "review.js",
+              "DocumentMoniker": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames\\Scripts\\Review\\review.js",
+              "RelativeDocumentMoniker": "AvaliaGames\\Scripts\\Review\\review.js",
+              "ToolTip": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames\\Scripts\\Review\\review.js",
+              "RelativeToolTip": "AvaliaGames\\Scripts\\Review\\review.js",
+              "ViewState": "AgIAAIoAAAAAAAAAAAAmwKEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-08-21T17:13:19.323Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "sitemin.css",
+              "DocumentMoniker": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames\\wwwroot\\css\\sitemin.css",
+              "RelativeDocumentMoniker": "AvaliaGames\\wwwroot\\css\\sitemin.css",
+              "ToolTip": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames\\wwwroot\\css\\sitemin.css",
+              "RelativeToolTip": "AvaliaGames\\wwwroot\\css\\sitemin.css",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAcwBoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-08-21T13:47:07.991Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "Site.css",
+              "DocumentMoniker": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames\\wwwroot\\css\\Site.css",
+              "RelativeDocumentMoniker": "AvaliaGames\\wwwroot\\css\\Site.css",
+              "ToolTip": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames\\wwwroot\\css\\Site.css",
+              "RelativeToolTip": "AvaliaGames\\wwwroot\\css\\Site.css",
+              "ViewState": "AgIAABAAAAAAAAAAAAAcwCEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-08-21T13:27:45.319Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "ReviewCreateRequest.cs",
+              "DocumentMoniker": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames.Application\\Dtos\\Review\\ReviewCreateRequest.cs",
+              "RelativeDocumentMoniker": "AvaliaGames.Application\\Dtos\\Review\\ReviewCreateRequest.cs",
+              "ToolTip": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames.Application\\Dtos\\Review\\ReviewCreateRequest.cs",
+              "RelativeToolTip": "AvaliaGames.Application\\Dtos\\Review\\ReviewCreateRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T12:21:40.223Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ReviewController.cs",
+              "DocumentMoniker": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames\\Controllers\\ReviewController.cs",
+              "RelativeDocumentMoniker": "AvaliaGames\\Controllers\\ReviewController.cs",
+              "ToolTip": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames\\Controllers\\ReviewController.cs",
+              "RelativeToolTip": "AvaliaGames\\Controllers\\ReviewController.cs",
+              "ViewState": "AgIAAJMAAAAAAAAAAAAUwK0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T12:19:42.979Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "Review.cs",
+              "DocumentMoniker": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames.Domain\\Models\\Review.cs",
+              "RelativeDocumentMoniker": "AvaliaGames.Domain\\Models\\Review.cs",
+              "ToolTip": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames.Domain\\Models\\Review.cs",
+              "RelativeToolTip": "AvaliaGames.Domain\\Models\\Review.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAABoAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T12:07:38.435Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LoginController.cs",
+              "DocumentMoniker": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames\\Controllers\\LoginController.cs",
+              "RelativeDocumentMoniker": "AvaliaGames\\Controllers\\LoginController.cs",
+              "ToolTip": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames\\Controllers\\LoginController.cs",
+              "RelativeToolTip": "AvaliaGames\\Controllers\\LoginController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAIAzwCkAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T23:58:47.902Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "LoginResponse.cs",
+              "DocumentMoniker": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames.Application\\Dtos\\User\\LoginResponse.cs",
+              "RelativeDocumentMoniker": "AvaliaGames.Application\\Dtos\\User\\LoginResponse.cs",
+              "ToolTip": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames.Application\\Dtos\\User\\LoginResponse.cs",
+              "RelativeToolTip": "AvaliaGames.Application\\Dtos\\User\\LoginResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T23:58:09.394Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GameRepository.cs",
+              "DocumentMoniker": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames.Infrastructure\\Repositories\\GameRepository.cs",
+              "RelativeDocumentMoniker": "AvaliaGames.Infrastructure\\Repositories\\GameRepository.cs",
+              "ToolTip": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames.Infrastructure\\Repositories\\GameRepository.cs",
+              "RelativeToolTip": "AvaliaGames.Infrastructure\\Repositories\\GameRepository.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAWwCoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T23:51:09.129Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "GameService.cs",
+              "DocumentMoniker": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames.Application\\Services\\GameService.cs",
+              "RelativeDocumentMoniker": "AvaliaGames.Application\\Services\\GameService.cs",
+              "ToolTip": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames.Application\\Services\\GameService.cs",
+              "RelativeToolTip": "AvaliaGames.Application\\Services\\GameService.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAACQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T23:46:06.082Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "Web.config",
+              "DocumentMoniker": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames\\Views\\Web.config",
+              "RelativeDocumentMoniker": "AvaliaGames\\Views\\Web.config",
+              "ToolTip": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames\\Views\\Web.config",
+              "RelativeToolTip": "AvaliaGames\\Views\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-08-20T23:47:13.63Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "SwaggerFileUploadFilter.cs",
+              "DocumentMoniker": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames\\Filters\\SwaggerFileUploadFilter.cs",
+              "RelativeDocumentMoniker": "AvaliaGames\\Filters\\SwaggerFileUploadFilter.cs",
+              "ToolTip": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames\\Filters\\SwaggerFileUploadFilter.cs",
+              "RelativeToolTip": "AvaliaGames\\Filters\\SwaggerFileUploadFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T22:48:21.914Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "SwaggerConfig.cs",
+              "DocumentMoniker": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames\\App_Start\\SwaggerConfig.cs",
+              "RelativeDocumentMoniker": "AvaliaGames\\App_Start\\SwaggerConfig.cs",
+              "ToolTip": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames\\App_Start\\SwaggerConfig.cs",
+              "RelativeToolTip": "AvaliaGames\\App_Start\\SwaggerConfig.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAUwBMAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T22:47:44.454Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "UploadResponse.cs",
+              "DocumentMoniker": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames.Application\\Dtos\\Upload\\UploadResponse.cs",
+              "RelativeDocumentMoniker": "AvaliaGames.Application\\Dtos\\Upload\\UploadResponse.cs",
+              "ToolTip": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames.Application\\Dtos\\Upload\\UploadResponse.cs",
+              "RelativeToolTip": "AvaliaGames.Application\\Dtos\\Upload\\UploadResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T22:43:03.026Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "UploadController.cs",
+              "DocumentMoniker": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames\\Controllers\\UploadController.cs",
+              "RelativeDocumentMoniker": "AvaliaGames\\Controllers\\UploadController.cs",
+              "ToolTip": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames\\Controllers\\UploadController.cs",
+              "RelativeToolTip": "AvaliaGames\\Controllers\\UploadController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAWwBoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T21:52:04.149Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames.Domain\\Models\\User.cs",
+              "RelativeDocumentMoniker": "AvaliaGames.Domain\\Models\\User.cs",
+              "ToolTip": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames.Domain\\Models\\User.cs",
+              "RelativeToolTip": "AvaliaGames.Domain\\Models\\User.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAUwFAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T19:55:43.265Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "AvaliaGames\\Controllers\\AccountController.cs",
+              "ToolTip": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "AvaliaGames\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T19:42:10.866Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "GameResponse.cs",
+              "DocumentMoniker": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames.Application\\Dtos\\Game\\GameResponse.cs",
+              "RelativeDocumentMoniker": "AvaliaGames.Application\\Dtos\\Game\\GameResponse.cs",
+              "ToolTip": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames.Application\\Dtos\\Game\\GameResponse.cs",
+              "RelativeToolTip": "AvaliaGames.Application\\Dtos\\Game\\GameResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T19:19:29.84Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "GameMvcController.cs",
+              "DocumentMoniker": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames\\Controllers\\GameMvcController.cs",
+              "RelativeDocumentMoniker": "AvaliaGames\\Controllers\\GameMvcController.cs",
+              "ToolTip": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames\\Controllers\\GameMvcController.cs",
+              "RelativeToolTip": "AvaliaGames\\Controllers\\GameMvcController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T18:57:55.263Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "GameController.cs",
+              "DocumentMoniker": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames\\Controllers\\GameController.cs",
+              "RelativeDocumentMoniker": "AvaliaGames\\Controllers\\GameController.cs",
+              "ToolTip": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames\\Controllers\\GameController.cs",
+              "RelativeToolTip": "AvaliaGames\\Controllers\\GameController.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAUwEoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T18:31:03.329Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "game.js",
+              "DocumentMoniker": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames\\Scripts\\Game\\game.js",
+              "RelativeDocumentMoniker": "AvaliaGames\\Scripts\\Game\\game.js",
+              "ToolTip": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames\\Scripts\\Game\\game.js",
+              "RelativeToolTip": "AvaliaGames\\Scripts\\Game\\game.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-08-20T18:29:16.577Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "AvaliaGames\\Controllers\\UserController.cs",
+              "ToolTip": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames\\Controllers\\UserController.cs",
+              "RelativeToolTip": "AvaliaGames\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAJAAAAAAAAAAAAAYwKoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T18:22:33.087Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "PublisherService.cs",
+              "DocumentMoniker": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames.Application\\Services\\PublisherService.cs",
+              "RelativeDocumentMoniker": "AvaliaGames.Application\\Services\\PublisherService.cs",
+              "ToolTip": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames.Application\\Services\\PublisherService.cs",
+              "RelativeToolTip": "AvaliaGames.Application\\Services\\PublisherService.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAAAEYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T18:21:33.551Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames.Application\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "AvaliaGames.Application\\Services\\UserService.cs",
+              "ToolTip": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames.Application\\Services\\UserService.cs",
+              "RelativeToolTip": "AvaliaGames.Application\\Services\\UserService.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAAAEwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T18:21:15.32Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IPublisherRepository.cs",
+              "DocumentMoniker": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames.Domain\\Abstractions\\IPublisherRepository.cs",
+              "RelativeDocumentMoniker": "AvaliaGames.Domain\\Abstractions\\IPublisherRepository.cs",
+              "ToolTip": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames.Domain\\Abstractions\\IPublisherRepository.cs",
+              "RelativeToolTip": "AvaliaGames.Domain\\Abstractions\\IPublisherRepository.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAArwBYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T18:20:01.02Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "PublisherRepository.cs",
+              "DocumentMoniker": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames.Infrastructure\\Repositories\\PublisherRepository.cs",
+              "RelativeDocumentMoniker": "AvaliaGames.Infrastructure\\Repositories\\PublisherRepository.cs",
+              "ToolTip": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames.Infrastructure\\Repositories\\PublisherRepository.cs",
+              "RelativeToolTip": "AvaliaGames.Infrastructure\\Repositories\\PublisherRepository.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAywEsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T18:19:05.667Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames.Infrastructure\\Repositories\\UserRepository.cs",
+              "RelativeDocumentMoniker": "AvaliaGames.Infrastructure\\Repositories\\UserRepository.cs",
+              "ToolTip": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames.Infrastructure\\Repositories\\UserRepository.cs",
+              "RelativeToolTip": "AvaliaGames.Infrastructure\\Repositories\\UserRepository.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAAAD8AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T18:18:42.715Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames\\Views\\UserMvc\\Index.cshtml",
+              "RelativeDocumentMoniker": "AvaliaGames\\Views\\UserMvc\\Index.cshtml",
+              "ToolTip": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames\\Views\\UserMvc\\Index.cshtml",
+              "RelativeToolTip": "AvaliaGames\\Views\\UserMvc\\Index.cshtml",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAiwBEAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-20T18:10:27.652Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "login.js",
+              "DocumentMoniker": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames\\Scripts\\Login\\login.js",
+              "RelativeDocumentMoniker": "AvaliaGames\\Scripts\\Login\\login.js",
+              "ToolTip": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames\\Scripts\\Login\\login.js",
+              "RelativeToolTip": "AvaliaGames\\Scripts\\Login\\login.js",
+              "ViewState": "AgIAAHUAAAAAAAAAAAAmwH4AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-08-20T17:04:50.998Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PublisherController.cs",
+              "DocumentMoniker": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames\\Controllers\\PublisherController.cs",
+              "RelativeDocumentMoniker": "AvaliaGames\\Controllers\\PublisherController.cs",
+              "ToolTip": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames\\Controllers\\PublisherController.cs",
+              "RelativeToolTip": "AvaliaGames\\Controllers\\PublisherController.cs",
+              "ViewState": "AgIAAIQAAAAAAAAAAAAUwJ4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T16:34:53.264Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "AvaliaGames\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "AvaliaGames\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAKEAAAAAAAAAAAAAAK0AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-20T16:23:45.692Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "UserMvcController.cs",
+              "DocumentMoniker": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames\\Controllers\\UserMvcController.cs",
+              "RelativeDocumentMoniker": "AvaliaGames\\Controllers\\UserMvcController.cs",
+              "ToolTip": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames\\Controllers\\UserMvcController.cs",
+              "RelativeToolTip": "AvaliaGames\\Controllers\\UserMvcController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T16:21:52.056Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "PublisherMvcController.cs",
+              "DocumentMoniker": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames\\Controllers\\PublisherMvcController.cs",
+              "RelativeDocumentMoniker": "AvaliaGames\\Controllers\\PublisherMvcController.cs",
+              "ToolTip": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames\\Controllers\\PublisherMvcController.cs",
+              "RelativeToolTip": "AvaliaGames\\Controllers\\PublisherMvcController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T16:21:49.077Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "user.js",
+              "DocumentMoniker": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames\\Scripts\\User\\user.js",
+              "RelativeDocumentMoniker": "AvaliaGames\\Scripts\\User\\user.js",
+              "ToolTip": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames\\Scripts\\User\\user.js",
+              "RelativeToolTip": "AvaliaGames\\Scripts\\User\\user.js",
+              "ViewState": "AgIAAJMAAAAAAAAAAAAmwK4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-08-20T14:44:27.618Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "publisher.js",
+              "DocumentMoniker": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames\\Scripts\\Publisher\\publisher.js",
+              "RelativeDocumentMoniker": "AvaliaGames\\Scripts\\Publisher\\publisher.js",
+              "ToolTip": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames\\Scripts\\Publisher\\publisher.js",
+              "RelativeToolTip": "AvaliaGames\\Scripts\\Publisher\\publisher.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-08-20T14:44:20.94Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "Publisher.cs",
+              "DocumentMoniker": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames.Domain\\Models\\Publisher.cs",
+              "RelativeDocumentMoniker": "AvaliaGames.Domain\\Models\\Publisher.cs",
+              "ToolTip": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames.Domain\\Models\\Publisher.cs",
+              "RelativeToolTip": "AvaliaGames.Domain\\Models\\Publisher.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAowBsAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T14:38:45.734Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames\\Views\\PublisherMvc\\Index.cshtml",
+              "RelativeDocumentMoniker": "AvaliaGames\\Views\\PublisherMvc\\Index.cshtml",
+              "ToolTip": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames\\Views\\PublisherMvc\\Index.cshtml",
+              "RelativeToolTip": "AvaliaGames\\Views\\PublisherMvc\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-20T14:35:59.54Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames\\Views\\GameMvc\\Index.cshtml",
+              "RelativeDocumentMoniker": "AvaliaGames\\Views\\GameMvc\\Index.cshtml",
+              "ToolTip": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames\\Views\\GameMvc\\Index.cshtml",
+              "RelativeToolTip": "AvaliaGames\\Views\\GameMvc\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-20T14:23:23.147Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Game.cs",
+              "DocumentMoniker": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames.Domain\\Models\\Game.cs",
+              "RelativeDocumentMoniker": "AvaliaGames.Domain\\Models\\Game.cs",
+              "ToolTip": "D:\\ProjetosTeste\\AvaliaGames\\AvaliaGames.Domain\\Models\\Game.cs",
+              "RelativeToolTip": "AvaliaGames.Domain\\Models\\Game.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAWwDgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T14:23:08.778Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

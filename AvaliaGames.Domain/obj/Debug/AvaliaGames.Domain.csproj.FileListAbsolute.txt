@@ -1,0 +1,16 @@
+D:\ProjetosTeste\AvaliaGames\AvaliaGames.Domain\bin\Debug\AvaliaGames.Domain.dll.config
+D:\ProjetosTeste\AvaliaGames\AvaliaGames.Domain\bin\Debug\AvaliaGames.Domain.dll
+D:\ProjetosTeste\AvaliaGames\AvaliaGames.Domain\bin\Debug\AvaliaGames.Domain.pdb
+D:\ProjetosTeste\AvaliaGames\AvaliaGames.Domain\bin\Debug\AvaliaGames.UtilLibrary.dll
+D:\ProjetosTeste\AvaliaGames\AvaliaGames.Domain\bin\Debug\EntityFramework.dll
+D:\ProjetosTeste\AvaliaGames\AvaliaGames.Domain\bin\Debug\EntityFramework.SqlServer.dll
+D:\ProjetosTeste\AvaliaGames\AvaliaGames.Domain\bin\Debug\AvaliaGames.UtilLibrary.pdb
+D:\ProjetosTeste\AvaliaGames\AvaliaGames.Domain\bin\Debug\EntityFramework.xml
+D:\ProjetosTeste\AvaliaGames\AvaliaGames.Domain\bin\Debug\EntityFramework.SqlServer.xml
+D:\ProjetosTeste\AvaliaGames\AvaliaGames.Domain\obj\Debug\AvaliaGames.Domain.csproj.AssemblyReference.cache
+D:\ProjetosTeste\AvaliaGames\AvaliaGames.Domain\obj\Debug\AvaliaGames.Domain.csproj.CoreCompileInputs.cache
+D:\ProjetosTeste\AvaliaGames\AvaliaGames.Domain\obj\Debug\AvaliaGa.85B051B9.Up2Date
+D:\ProjetosTeste\AvaliaGames\AvaliaGames.Domain\obj\Debug\AvaliaGames.Domain.dll
+D:\ProjetosTeste\AvaliaGames\AvaliaGames.Domain\obj\Debug\AvaliaGames.Domain.pdb
+D:\ProjetosTeste\AvaliaGames\AvaliaGames.Domain\bin\Debug\Newtonsoft.Json.dll
+D:\ProjetosTeste\AvaliaGames\AvaliaGames.Domain\bin\Debug\Newtonsoft.Json.xml

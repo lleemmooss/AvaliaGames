@@ -1,0 +1,6 @@
+D:\ProjetosTeste\AvaliaGames\AvaliaGames.UtilLibrary\bin\Debug\AvaliaGames.UtilLibrary.dll
+D:\ProjetosTeste\AvaliaGames\AvaliaGames.UtilLibrary\bin\Debug\AvaliaGames.UtilLibrary.pdb
+D:\ProjetosTeste\AvaliaGames\AvaliaGames.UtilLibrary\obj\Debug\AvaliaGames.UtilLibrary.csproj.AssemblyReference.cache
+D:\ProjetosTeste\AvaliaGames\AvaliaGames.UtilLibrary\obj\Debug\AvaliaGames.UtilLibrary.csproj.CoreCompileInputs.cache
+D:\ProjetosTeste\AvaliaGames\AvaliaGames.UtilLibrary\obj\Debug\AvaliaGames.UtilLibrary.dll
+D:\ProjetosTeste\AvaliaGames\AvaliaGames.UtilLibrary\obj\Debug\AvaliaGames.UtilLibrary.pdb
